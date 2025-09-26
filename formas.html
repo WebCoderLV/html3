@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="lv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formas</title>
+  </head>
+  <body>
+    <header>
+      <h1>Formas</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Mājas lapa</a></li>
+          <li><a href="redaktors.html">Avīzes redaktors</a></li>
+          <li><a href="/#atputa">Atpūta Ziemupē</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <form action="https://httpbin.org/post" method="post">
+        <fieldset>
+          <legend>Formas piemērs</legend>
+          <h2>Teksta Inputs</h2>
+          <label for="username">Lietotājvārds:</label>
+          <input
+            type="text"
+            name="username"
+            id="username"
+            placeholder="Ievadiet lietotājvārdu"
+            required
+          />
+          <h2>Parole</h2>
+          <label for="password">Parole:</label>
+          <input
+            type="password"
+            name="password"
+            id="password"
+            placeholder="Ievadiet paroli"
+            required
+          />
+          <h2>E-pasts</h2>
+          <label for="email">E-pasts:</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Ievadiet e-pastu"
+          />
+          <h2>Skaitlis</h2>
+          <label for="age">Vecums:</label>
+          <input
+            type="number"
+            name="age"
+            id="age"
+            min="20"
+            max="90"
+            step="10"
+          />
+          <h2>Datums</h2>
+          <label for="date">Dzimšanas datums:</label>
+          <input type="date" name="date" id="date" />
+          <h2>Telefons</h2>
+          <label for="phone">Telefona numurs:</label>
+          <input
+            type="tel"
+            name="phone"
+            id="phone"
+            placeholder="Ievadiet telefona numuru"
+          />
+        </fieldset>
+        <br />
+        <fieldset>
+          <legend>Vairāk formas piemēru</legend>
+          <h2>Radio pogas</h2>
+
+          <input type="radio" name="gender" id="male" value="1" />
+
+          <label for="male">Vīrietis</label><br />
+
+          <input type="radio" name="gender" id="female" value="2" />
+
+          <label for="female">Sieviete</label><br />
+
+          <input type="radio" name="gender" id="other" value="3" />
+          <label for="other">Cits</label><br />
+
+          <h2>Izvēles čekboks</h2>
+          <input type="checkbox" name="interests" id="sports" value="sports" />
+          <label for="sports">Sports</label><br />
+
+          <input type="checkbox" name="interests" id="music" value="music" />
+          <label for="music">Mūzika</label><br />
+
+          <input type="checkbox" name="interests" id="art" value="art" />
+          <label for="art">Māksla</label><br />
+
+          <label for="other">Cits:</label>
+          <input
+            type="checkbox"
+            name="interests"
+            id="other"
+            value="other"
+          /><br />
+          <h2>Izvēlne</h2>
+          <label for="country">Valsts:</label>
+          <select name="country" id="country" multiple size="6">
+            <optgroup label="Baltijas valstis">
+              <option value="ee">Igaunija</option>
+              <option value="lt">Lietuva</option>
+              <option value="lv" selected>Latvija</option>
+              <option value="fi">Somija</option>
+            </optgroup>
+            <optgroup label="Ziemeļvalstis">
+              <option value="se">Zviedrija</option>
+              <option value="no">Norvēģija</option>
+              <option value="dk">Dānija</option>
+            </optgroup>
+            <option value="pl">Polija</option>
+            <option value="de">Vācija</option>
+          </select>
+          <h2>Select otrs variants</h2>
+          <label for="fruits">Augļi:</label>
+          <input
+            list="fruit-list"
+            name="fruits"
+            id="fruits"
+            placeholder="Izvēlieties augli"
+          />
+          <datalist id="fruit-list">
+            <option value="Ābols" />
+            <option value="Banāns" />
+            <option value="Citrons" />
+            <option value="Dateles" />
+            <option value="Elderberries" />
+          </datalist>
+        </fieldset>
+        <fieldset>
+          <legend>Uzraksti atsauksmi!</legend>
+          <textarea
+            name="feedback"
+            id="feedback"
+            rows="10"
+            cols="100"
+            placeholder="Ievadiet savu atsauksmi"
+            maxlength="128"
+          ></textarea>
+        </fieldset>
+        <br />
+        <button type="submit">Iesniegt</button>
+        <button type="reset">Atiestatīt</button>
+        <button type="button" onclick="alert('Poga nospiesta!')">
+          Nospied mani
+        </button>
+      </form>
+    </main>
+    <footer>
+      <p>&copy; 2024 Arturs</p>
+    </footer>
+  </body>
+</html>
